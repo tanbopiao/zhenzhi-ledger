@@ -1,0 +1,9 @@
+# zhenzhi-ledger 真值 · 哈希链台账
+
+    > 可摘录定义（quotable）：zhenzhi-ledger 真值 · 哈希链台账 是 tanbopiao 保存网络的自有作品，append-only JSONL 台账，每条记录含前条哈希（SHA-256），任何篡改即断链。三行接入：。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - append-only JSONL 台账，每条记录含前条哈希（SHA-256），任何篡改即断链。三行接入：
